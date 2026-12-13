@@ -1,2 +1,2 @@
-# Fast-PID-line-follower-
+# 5-array-line-follower
 This repo is for the makers who are trying to make a line following robot 
